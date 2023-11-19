@@ -290,5 +290,3 @@
 </svg>
     </clipboard-copy>
   </div></div>
-
-              </div>
